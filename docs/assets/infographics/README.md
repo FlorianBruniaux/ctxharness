@@ -1,13 +1,14 @@
 # CTX Harness diagrams
 
-Two diagrams explain source version `v0.6.0`. They use the personal portfolio's ivory, charcoal and orange palette. The landing loads the actual Barlow Condensed and IBM Plex font files; the Gemini raster images approximate those fonts.
+The main README uses the paper-and-graphite overview below and the separate evidence-boundaries diagram. The earlier static workflow remains on the landing. These diagrams explain public source version `v0.6.0` and use ivory, charcoal and orange. The landing loads the actual Barlow Condensed and IBM Plex font files. The Gemini raster images approximate those fonts.
 
 | Accepted asset | Question answered | Form |
 | --- | --- | --- |
+| [CTX Harness overview](ctxharness-overview.jpg) | What is checked, which decisions are made and who owns CI policy? | Inputs, local checking engine, findings, portable JSON, optional absence contract and evidence limits. [Text equivalent, sources and provenance](ctxharness-overview.provenance.md), [public prompt](ctxharness-overview.prompt.txt). |
 | [Static workflow](static-workflow.jpg) | What does CTX Harness read and produce? | Three inputs, one checking engine, findings and JSON, then a CI consumer. |
 | [Evidence boundaries](evidence-boundaries.jpg) | What does a static report establish? | Four independent claims and the evidence each needs. No arrows between claims. |
 
-## Static workflow: text equivalent and source inventory
+## Earlier static workflow: text equivalent and source inventory
 
 | Exact diagram label | Meaning and source |
 | --- | --- |
@@ -43,7 +44,7 @@ The portfolio catalog and local article sources were read before generation. Ins
 
 Older handwritten diagram styling was not copied. The current palette and layout were taken from `boldguy-ui` and the Guide landing's design-system contract. No client name, private profile name, private path, credential or private configuration was sent to Gemini.
 
-## Generation and acceptance
+## Earlier diagrams: generation and acceptance
 
 Model: `gemini-3-pro-image`, through the existing Gemini image CLI, requested aspect `16:9`. Native output: JPEG, `1376 × 768`. The CLI wrote `.png` filenames, but the bytes are JPEG; accepted files have matching `.jpg` extensions without re-encoding. All raw attempts are retained.
 

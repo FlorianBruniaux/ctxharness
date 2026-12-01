@@ -25,7 +25,7 @@ Catch stale paths, scripts and versions in your AI docs. Inspect Claude Code and
 CTX Harness is a local CLI and TypeScript library. It reads your existing `CLAUDE.md`, `AGENTS.md` and `.cursorrules`, compares supported claims with your codebase and makes missing evidence explicit. No model API key is needed.
 
 <p align="center">
-  <img src="docs/assets/infographics/static-workflow.jpg" width="1100" alt="Agent instructions, project configuration and explicit expectations feed deterministic CTX Harness checks. Findings and versioned portable JSON are outputs. A CI consumer validates the schema and applies its policy. Static evidence does not prove client loading or execution." />
+  <img src="docs/assets/infographics/ctxharness-overview.jpg" width="1100" alt="Maintainer-owned instructions and configuration feed local deterministic checks, which produce findings and portable JSON. A CI consumer validates the report and applies project policy. An optional Claude/project contract can forbid a named MCP declaration, with absent, declared and unverifiable outcomes. Static evidence does not prove client loading, execution or benefit." />
 </p>
 
 <p align="center">

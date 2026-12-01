@@ -1,6 +1,6 @@
 # Documentation visual assets
 
-The current README uses two ivory, charcoal and orange diagrams generated with Gemini. Their [source inventory, text equivalents, prompts and review record](infographics/README.md) are kept together. The landing uses the same accepted images and readable HTML equivalents on mobile.
+The current README uses the [CTX Harness overview](infographics/ctxharness-overview.jpg) and the separate evidence-boundaries diagram. Both were generated with Gemini in ivory, graphite and orange. The overview's [public prompt, source inventory and review provenance](infographics/ctxharness-overview.provenance.md) describe the public `v0.6.0` implementation. The [diagram catalog](infographics/README.md) retains earlier images and generation records. The landing continues to use the earlier static-workflow and evidence-boundaries images with readable HTML equivalents on mobile.
 
 ## Historical workflow image
 
