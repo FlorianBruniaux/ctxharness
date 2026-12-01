@@ -1,0 +1,65 @@
+Create ONE finished technical DATA INFOGRAPHIC for the public English README of CTX Harness. Landscape 3:2 canvas, native high resolution. Explain the implemented static checking workflow, an optional decision contract, outputs and limits. It must remain readable at 1000 pixels display width.
+
+EDITORIAL VISUAL STYLE
+Warm ivory paper #F3F0E9, warm white cards #FBF9F4, near-black graphite #191B1D, charcoal #292C30, vivid orange #F97316. Strong bold condensed headings resembling Barlow Condensed, clean IBM Plex Sans style body, IBM Plex Mono style technical labels. Font names are instructions and must never appear in the artwork. Black text on orange, dark text on paper. Fine graphite pencil drawings with a crisp geometric layout. Modest corner radii, thin charcoal strokes, hard offset shadows, small orange industrial brick markers at connector ports. Generous gutters, confident typography, subtle paper grain. No gradients, neon, blue, teal, purple, glossy 3D, stock imagery, decorative charts, invented badges or client branding. The ONLY saturated orange card is the central checking engine. Small purposeful graphite drawings: document stack for inputs, magnifier and gear for checks, report sheets for outputs, a small human with checklist for the CI policy role. No decorative robot or scene. No arrows within drawings.
+
+CANVAS AND HIERARCHY
+Finished editorial engineering field guide, never an annotated layout or wireframe. No percentages, measurement guides, coordinates, layout labels or connector IDs may appear. Top: spacious hero header. Middle: three columns. Left is one input card. Centre is one orange checking card. Right has two separate stacked output cards, Findings above Portable JSON. Bottom: a wide optional-contract panel below the left and centre columns, and a separate CI consumer card below Portable JSON on the right. The contract panel has a dashed graphite border because it is optional. Its three outcomes form three clearly separated cells, without arrows. Beneath the panels place a slim ivory limit band, then a small source footer. Do not shrink body copy to fit decoration. Keep drawings small and outside text areas.
+
+CLOSED VISIBLE TEXT INVENTORY
+Eyebrow, once: "CTX HARNESS · v0.6.0"
+Main headline, huge, top left, once: "Check agent instructions before the next session"
+Subtitle, once: "Local static checks. Explicit expectations. Portable evidence."
+
+Left input card, each string once:
+"01 · SELECT INPUTS"
+"Maintainer owns the files"
+"CLAUDE.md · AGENTS.md · .cursorrules"
+"Claude Code / Codex configuration"
+"Project or global scope"
+
+Central orange checking card, each string once:
+"02 · CHECK LOCALLY"
+"CLI · TypeScript library"
+"Supported doc claims vs code"
+"Configuration declarations"
+"Coverage · bytes · token estimates"
+"No LLM required"
+
+Right upper output card, each string once:
+"FINDINGS"
+"PASS · WARN · FAIL"
+"UNKNOWN · N/A"
+
+Right lower output card, each string once:
+"PORTABLE JSON"
+"Versioned static report"
+
+Bottom-left wide optional-contract panel, each string once:
+"OPTIONAL --expect · CLAUDE / PROJECT"
+"Example: forbid design in .mcp.json"
+Three separate outcome cells, in this reading order, each string once:
+"Absent: PASS"
+"Declared: FAIL"
+"Unverifiable: UNKNOWN"
+Two explanatory lines below the cells, each once:
+"FAIL or UNKNOWN fails this contract"
+"Other mandatory failures still apply"
+
+Bottom-right CI consumer card, each string once:
+"CI CONSUMER"
+"Validate report schema"
+"Apply project policy"
+"Valid JSON can contain failures"
+
+Limit band, each string once:
+"STATIC EVIDENCE HAS LIMITS"
+"No proof of client loading, execution or benefit"
+
+Footer, once: "github.com/FlorianBruniaux/ctxharness"
+
+EXACT DIRECTED CONNECTOR INVENTORY
+Exactly FOUR directed connectors. All solid, one-way, one arrowhead at destination. Input card to the orange checking card, left to right. Orange checking card to Findings, rightward. Orange checking card to Portable JSON, rightward. Portable JSON to CI consumer, downward. Route the two outgoing engine connectors separately so they do not cross. Small orange square ports may anchor these four connectors. No connection between Findings and Portable JSON. No connection from Findings to CI consumer. No arrows to or from the optional-contract panel or the limit band. No return arrows or loops. The optional-contract panel is an explanatory inset of a caller-selected check, not a workflow stage or a configuration generator.
+
+FAITHFULNESS AND TYPOGRAPHY
+Print exactly the text inventory with case, punctuation and technical filenames preserved, each string once. In particular use two ASCII hyphens in --expect. No extra caption, name, initials, slogan, logo, watermark, statistics, version or guarantee. Colour codes, font names and instruction headings must not become visible text. The example outcomes refer only to the named absence requirement, not overall command success. Unknown evidence fails that explicit contract, while other unknown diagnostic findings are not automatically failures. Static token estimates are not model-request measurements or token savings. Configuration diagnosis does not execute selected hooks, tools or MCP servers. Input generation belongs to the repository maintainer. The CI consumer owns report validation and workflow policy. These facts explain the diagram and must not add visible text. Everything required is in this brief, do not browse or invent.

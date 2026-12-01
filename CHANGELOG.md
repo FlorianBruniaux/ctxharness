@@ -10,6 +10,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/). Versioning fol
 
 ### Changed
 
+- README illustration (2026-12-01): replace the main workflow image with a reviewed paper-and-graphite overview of local checks, optional Claude/project expectations, report outputs and CI policy. Preserve the public prompt, source inventory, native image and review provenance alongside historical diagrams.
 - Installation documentation (2026-11-19): announce npm v0.6.0, use the published CLI for README and landing examples, and retain source builds as an alternative.
 - Landing publication (2026-11-19): use the verified custom domain `https://ctxharness.bruniaux.com/` for canonical, social metadata, structured entities and sitemap URLs.
 - Landing SEO (2026-11-18): generate consistent product metadata, canonical and social links, structured entities, production robots/sitemap and non-indexable preview output. Preserve the demo API and add built-output regression checks. Publication and Google observations remain separate.
